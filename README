@@ -1,0 +1,10 @@
+## Flexisaf_Task_4
+Data ingestion notebook using pandas — build a Jupyter notebook that loads CSV/JSON/text data, handles missing values, normalizes column names, performs simple EDA (head(), describe(), value_counts()), and exports a cleaned CSV.
+
+This notebook loads a csv file (heart.csv), handles missing data and normalizes(scales) and exports a cleaned(preprocessed) data into a new dataset(preprocessed_data.csv)
+
+It also does some Exploratory Data Analysis(EDA) like: head(), describe() and value_counts()
+
+## How to run
+-Load code from repository 
+-Load csv file
